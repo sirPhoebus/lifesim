@@ -1,0 +1,1 @@
+call npx expo start
